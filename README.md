@@ -34,6 +34,9 @@ The build writes the page to `dist`. Copy the contents of `dist` to the web root
 
 ## Tests
 
+You need Cargo to install `ian-lint`.
+
 ```bash
-pnpm check && ian-lint fe && pnpm build
+pnpm lint:install
+pnpm check && pnpm build
 ```
