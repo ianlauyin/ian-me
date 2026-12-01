@@ -10,7 +10,7 @@
         "test": "vitest run --passWithNoTests",
         "format": "biome format",
         "lint:install": "cargo install --locked --git https://github.com/ianlauyin/ian-framework --rev f79a418f3167986b41832721ebc4c2cb05649237 ian-lint",
-        "lint": "ian-lint fe .",
+        "lint": "biome check && ian-lint fe .",
         "check": "pnpm format && pnpm typecheck && pnpm test && pnpm lint"
     },
     "dependencies": {

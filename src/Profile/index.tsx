@@ -1,9 +1,10 @@
 import {For} from "solid-js";
 import {AgentLog} from "./AgentLog";
-import {FOOTNOTE, INTRO, LINKS, LOOP, NAME, PROJECTS, ROLE, STATUS, TAGLINE, TOOLS} from "./content";
+import {FOOTNOTE, INTRO, LINKS, type Link, LOOP, NAME, PROJECTS, type Project, ROLE, STATUS, type Step, TAGLINE, TOOLS, type ToolGroup} from "./content";
 import "./index.css";
+import type {JSX} from "@solidjs/web";
 
-export function Profile() {
+export function Profile(): JSX.Element {
     return (
         <main id="profile" class="profile">
             <header class="hero">
@@ -29,7 +30,7 @@ export function Profile() {
                     <p class="intro">{INTRO}</p>
                     <nav class="links" aria-label="Links">
                         <For each={LINKS}>
-                            {link => (
+                            {(link: Link): JSX.Element => (
                                 <a href={link.href} target="_blank" rel="noreferrer">
                                     {link.label} ↗
                                 </a>
@@ -46,7 +47,7 @@ export function Profile() {
                 </h2>
                 <ol class="loop">
                     <For each={LOOP}>
-                        {step => (
+                        {(step: Step): JSX.Element => (
                             <li>
                                 <h3>{step.title}</h3>
                                 <p>{step.text}</p>
@@ -62,7 +63,7 @@ export function Profile() {
                 </h2>
                 <ul class="projects">
                     <For each={PROJECTS}>
-                        {project => (
+                        {(project: Project): JSX.Element => (
                             <li>
                                 <span class="icon" aria-hidden="true">
                                     {project.icon}
@@ -82,11 +83,11 @@ export function Profile() {
                 </h2>
                 <div class="tools">
                     <For each={TOOLS}>
-                        {group => (
+                        {(group: ToolGroup): JSX.Element => (
                             <div>
                                 <h3>{group.name}</h3>
                                 <ul>
-                                    <For each={group.tools}>{tool => <li>{tool}</li>}</For>
+                                    <For each={group.tools}>{(tool: string): JSX.Element => <li>{tool}</li>}</For>
                                 </ul>
                             </div>
                         )}
