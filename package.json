@@ -9,7 +9,7 @@
         "typecheck": "tsc -p tsconfig.json",
         "test": "vitest run --passWithNoTests",
         "format": "biome format",
-        "lint:install": "cargo install --locked --git https://github.com/ianlauyin/ian-framework --rev f79a418f3167986b41832721ebc4c2cb05649237 ian-lint",
+        "lint:install": "cargo install --locked --git https://github.com/ianlauyin/ian-framework --rev c56aadd37702d4788f9de98973ace08fa4639068 ian-lint",
         "lint": "biome check && ian-lint fe .",
         "check": "pnpm format && pnpm typecheck && pnpm test && pnpm lint"
     },
