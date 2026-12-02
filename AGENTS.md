@@ -14,4 +14,6 @@ Before you read or change a file in `src/` or `public/`, read `catalog.md`.
 
 Always value performance/efficiency/simplicity over strict correctness/defensive design, let me know if there is any trade off to make.
 
+- Keep comments minimal and focused on intent or non-obvious behaviour
+- Prefer straightforward code over unnecessary encapsulation and abstraction
 - After a refactor, run `pnpm check`, fix all the errors that it shows.
