@@ -66,7 +66,7 @@ export const PROJECTS: Project[] = [
     },
     {
         icon: "🧰",
-        name: "ian-toolkit",
+        name: "ian-work-center",
         stack: "Axum · SQLite · SolidJS",
         summary: "My personal toolkit and the template of my way of work. One local app with a TODO board, plus the AGENTS.md, rules and catalog files that every other repo copies.",
     },
