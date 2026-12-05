@@ -8,7 +8,7 @@ The live site is at https://me.ianlau.app.
 
 - `src/`: SolidJS and TypeScript. Vite builds the page into static files.
 - `public/`: the static assets.
-- `catalog.md`: the behaviour.
+- `spec/`: the behaviour.
 
 ## Change the text
 
