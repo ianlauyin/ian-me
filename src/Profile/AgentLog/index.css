@@ -28,10 +28,10 @@
             border-radius: 50%;
             background: #ff5f57;
 
-            & + span {
+            + span {
                 background: #febc2e;
 
-                & + span {
+                + span {
                     background: #28c840;
                 }
             }

@@ -286,14 +286,14 @@
         }
     }
 
-    @media (max-width: 820px) {
+    @media (width <= 820px) {
         > .hero {
             grid-template-columns: minmax(0, 1fr);
             gap: 40px;
         }
     }
 
-    @media (max-width: 600px) {
+    @media (width <= 600px) {
         padding-top: 48px;
         padding-inline: 16px;
 
