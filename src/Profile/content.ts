@@ -8,8 +8,7 @@ export const TAGLINE = {
     after: " that guides AI agents.",
 };
 
-export const INTRO =
-    "I give agents rules in AGENTS.md, a spec for each feature, and a plan for each phase. Automated checks catch errors. I review each change and use evidence to decide what to release.";
+export const INTRO = "I give agents rules in AGENTS.md and a spec for each feature. Linters check that the code follows the rules. Tests check its behaviour. I review the evidence before release.";
 
 export interface LogLine {
     who: "ian" | "agent" | "done";
@@ -17,10 +16,10 @@ export interface LogLine {
 }
 
 export const AGENT_LOG: LogLine[] = [
-    {who: "ian", text: "Phase 03 approved: update the log API."},
-    {who: "agent", text: "Read AGENTS.md, the phase plan, and spec/api.md."},
+    {who: "ian", text: "Update the log API."},
+    {who: "agent", text: "Read AGENTS.md and spec/api.md."},
     {who: "agent", text: "Updated the code and the API spec."},
-    {who: "agent", text: "Format check, tests, and ian-lint passed."},
+    {who: "agent", text: "ian-lint found a rule violation. I corrected it. Lint and tests passed."},
     {who: "ian", text: "Reviewed the diff and the test results. Commit the change."},
     {who: "done", text: "Pushed the commit. CI checks passed. ✓"},
 ];
@@ -32,16 +31,16 @@ export interface Step {
 
 export const LOOP: Step[] = [
     {
-        title: "Plan in phases",
-        text: "I divide the work into phases. Each phase has a plan that gives the required behaviour. I approve the plan before the agent starts.",
-    },
-    {
         title: "Give agents clear instructions",
         text: "AGENTS.md gives the rules for the repository. Each feature has a spec that records the requirements and key design decisions.",
     },
     {
+        title: "Check code with linters",
+        text: "ian-lint checks project rules. Biome checks JavaScript and TypeScript. Stylelint checks CSS. Agents correct the errors that the linters report.",
+    },
+    {
         title: "Run automated checks",
-        text: "Agents run format checks, tests, and my custom linter, ian-lint. They correct the errors. CI runs the checks again after each push.",
+        text: "Agents run tests and check the format locally. CI repeats the required checks after each push.",
     },
     {
         title: "Review with evidence",
@@ -83,7 +82,7 @@ export interface ToolGroup {
 }
 
 export const TOOLS: ToolGroup[] = [
-    {name: "Harness tools", tools: ["AGENTS.md", "Per-feature specs", "Phased plans", "ian-lint", "Tests and CI"]},
+    {name: "Harness tools", tools: ["AGENTS.md", "Per-feature specs", "ian-lint", "Biome", "Stylelint", "Tests and CI"]},
     {name: "AI agents", tools: ["Devin", "Claude Code", "Cursor"]},
 ];
 
