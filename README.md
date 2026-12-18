@@ -1,6 +1,6 @@
 # ian-me
 
-The personal website of Ian Lau. The page introduces Ian as an agentic engineer, the projects and the way of work.
+The personal website of Ian Lau. It shows how Ian builds a harness for AI agents with repository rules, per-feature specs, phased plans, automated checks, and human review.
 
 The live site is at https://me.ianlau.app.
 
@@ -12,7 +12,7 @@ The live site is at https://me.ianlau.app.
 
 ## Change the text
 
-All the text of the page is in `src/Profile/content.ts`.
+Most page text is in `src/Profile/content.ts`. The headings and demo labels are in `src/Profile/index.tsx` and `src/Profile/AgentLog/index.tsx`. The page title and description are in `index.html`.
 
 ## Run locally
 
