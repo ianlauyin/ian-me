@@ -1,6 +1,6 @@
 # ian-me
 
-The personal website of Ian Lau. It shows how Ian builds a harness for AI agents with repository rules, per-feature specs, phased plans, automated checks, and human review.
+The personal website of Ian Lau. It shows how Ian guides AI agents with repository rules and per-feature specs. Linters and tests check the code. Ian reviews the evidence.
 
 The live site is at https://me.ianlau.app.
 
