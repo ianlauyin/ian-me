@@ -1,15 +1,15 @@
 export const NAME = "Ian Lau";
-export const ROLE = "Agentic engineer · Hong Kong";
-export const STATUS = "agents online";
+export const ROLE = "Harness engineer · Hong Kong";
+export const STATUS = "harness ready";
 
 export const TAGLINE = {
-    before: "I don't type all the code. I ",
-    highlight: "direct the agents",
-    after: " that do.",
+    before: "I build the ",
+    highlight: "harness",
+    after: " that guides AI agents.",
 };
 
 export const INTRO =
-    "I'm an agentic engineer. I split a big build into reviewed phases, write the rules and the decisions down, then let AI agents write the code while I steer, review every diff and ship. Rust in the back, SolidJS in the front, and a strict check before anything is done.";
+    "I give agents rules in AGENTS.md, a spec for each feature, and a plan for each phase. Automated checks catch errors. I review each change and use evidence to decide what to release.";
 
 export interface LogLine {
     who: "ian" | "agent" | "done";
@@ -17,12 +17,12 @@ export interface LogLine {
 }
 
 export const AGENT_LOG: LogLine[] = [
-    {who: "ian", text: "Build phase 03: auth."},
-    {who: "agent", text: "Reading AGENTS.md, rules/ and catalog/…"},
-    {who: "agent", text: "Plan follows the phase. Starting with the session routes."},
-    {who: "agent", text: "cargo fmt, cargo test, ian-lint: all green ✓"},
-    {who: "ian", text: "Reviewed. Fix the 422 on a missing field, then commit."},
-    {who: "done", text: "Committed. Catalog updated. Coffee still warm ☕"},
+    {who: "ian", text: "Phase 03 approved: update the log API."},
+    {who: "agent", text: "Read AGENTS.md, the phase plan, and spec/api.md."},
+    {who: "agent", text: "Updated the code and the API spec."},
+    {who: "agent", text: "Format check, tests, and ian-lint passed."},
+    {who: "ian", text: "Reviewed the diff and the test results. Commit the change."},
+    {who: "done", text: "Pushed the commit. CI checks passed. ✓"},
 ];
 
 export interface Step {
@@ -33,19 +33,19 @@ export interface Step {
 export const LOOP: Step[] = [
     {
         title: "Plan in phases",
-        text: "A big build becomes a folder of small plans, one file per phase. Each phase has a behaviour section as the source of truth. I review and accept a phase before any work on it starts.",
+        text: "I divide the work into phases. Each phase has a plan that gives the required behaviour. I approve the plan before the agent starts.",
     },
     {
-        title: "Write the rules down",
-        text: "AGENTS.md tells the agent which rule file to read and when: debugging, git, writing, secrets. A catalog of every file keeps the decisions the code does not show, and the agent must stop and ask before it changes one.",
+        title: "Give agents clear instructions",
+        text: "AGENTS.md gives the rules for the repository. Each feature has a spec that records the requirements and key design decisions.",
     },
     {
-        title: "Let the agent build",
-        text: "The agent reads, plans, codes and tests. After each refactor it runs the format, the tests and my own linter, and it fixes every error. The same checks run again in CI on each push.",
+        title: "Run automated checks",
+        text: "Agents run format checks, tests, and my custom linter, ian-lint. They correct the errors. CI runs the checks again after each push.",
     },
     {
         title: "Review with evidence",
-        text: "I read every diff. A bug fix needs proof: a log line, a test or a line of code, not a guess. Reports are plain HTML with the cause, the evidence and the fix steps. Git stays simple: rebase only, no force push.",
+        text: "I read each diff before release. For a bug fix, I ask for evidence from a test, a log, or the code.",
     },
 ];
 
@@ -61,20 +61,19 @@ export const PROJECTS: Project[] = [
         icon: "🧱",
         name: "ian-framework",
         stack: "Rust · SolidJS",
-        summary:
-            "My shared foundation, with no business logic. Logging, cookie sessions, Cloud Storage, Redis, monitors, an ajax client and my own linter — so every project reuses instead of reinvents.",
+        summary: "Shared libraries give agents standard ways to add logging, sessions, and storage. My custom linter, ian-lint, checks the code against project rules.",
     },
     {
         icon: "🧰",
         name: "ian-work-center",
         stack: "Axum · SQLite · SolidJS",
-        summary: "My personal toolkit and the template of my way of work. One local app with a TODO board, plus the AGENTS.md, rules and catalog files that every other repo copies.",
+        summary: "My workspace for inspecting logs and writing reports. Report templates tell agents how to record the cause, evidence, and fix.",
     },
     {
         icon: "📜",
         name: "log-server",
         stack: "Axum · PostgreSQL · Cloud Storage",
-        summary: "One home for the logs of all my apps. Each backend sends batches of events, host CPU and disk warnings are recorded, and closed quarters move to archives in Cloud Storage.",
+        summary: "Collects logs from my apps. Agents and reviewers use the logs to find the cause of a bug and collect evidence for a fix.",
     },
 ];
 
@@ -84,8 +83,8 @@ export interface ToolGroup {
 }
 
 export const TOOLS: ToolGroup[] = [
-    {name: "The crew", tools: ["Devin", "Claude Code", "Cursor", "Build plans", "Rules & catalog"]},
-    {name: "The stack", tools: ["Rust", "Axum", "TypeScript", "SolidJS", "React", "Redux", "SQLite", "Postgres", "Redis", "Google Cloud"]},
+    {name: "Harness tools", tools: ["AGENTS.md", "Per-feature specs", "Phased plans", "ian-lint", "Tests and CI"]},
+    {name: "AI agents", tools: ["Devin", "Claude Code", "Cursor"]},
 ];
 
 export interface Link {
@@ -95,4 +94,4 @@ export interface Link {
 
 export const LINKS: Link[] = [{label: "GitHub", href: "https://github.com/ianlauyin"}];
 
-export const FOOTNOTE = "Built by one human and a few very patient agents 🤖";
+export const FOOTNOTE = "I build the harness. Agents help build the software.";

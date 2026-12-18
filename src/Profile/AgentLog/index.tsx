@@ -24,12 +24,12 @@ export function AgentLog(): JSX.Element {
     onCleanup(() => clearTimeout(timer));
 
     return (
-        <figure class="profile-agent-log" aria-label="A demo agent session">
+        <figure class="profile-agent-log" aria-label="Example of an agent using the harness">
             <div class="bar" aria-hidden="true">
                 <span />
                 <span />
                 <span />
-                <p>~/ian/log-server — agent session</p>
+                <p>~/ian/log-server — harness demo</p>
             </div>
             <ol class="lines">
                 <For each={AGENT_LOG.slice(0, shown())}>

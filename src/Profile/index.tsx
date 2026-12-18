@@ -17,7 +17,7 @@ export function Profile(): JSX.Element {
                         {ROLE}
                     </p>
                     <h1>
-                        Hi, I'm {NAME}{" "}
+                        I'm {NAME}{" "}
                         <span class="wave" aria-hidden="true">
                             👋
                         </span>
@@ -28,7 +28,7 @@ export function Profile(): JSX.Element {
                         {TAGLINE.after}
                     </p>
                     <p class="intro">{INTRO}</p>
-                    <nav class="links" aria-label="Links">
+                    <nav class="links" aria-label="Profile links">
                         <For each={LINKS}>
                             {(link: Link): JSX.Element => (
                                 <a href={link.href} target="_blank" rel="noreferrer">
@@ -43,7 +43,7 @@ export function Profile(): JSX.Element {
 
             <section class="block" aria-labelledby="profile-loop">
                 <h2 id="profile-loop">
-                    <span aria-hidden="true">🔁 </span>My agentic loop
+                    <span aria-hidden="true">🔁 </span>How my harness works
                 </h2>
                 <ol class="loop">
                     <For each={LOOP}>
@@ -59,7 +59,7 @@ export function Profile(): JSX.Element {
 
             <section class="block" aria-labelledby="profile-projects">
                 <h2 id="profile-projects">
-                    <span aria-hidden="true">🚀 </span>Shipped with my agents
+                    <span aria-hidden="true">🚀 </span>Projects that support the harness
                 </h2>
                 <ul class="projects">
                     <For each={PROJECTS}>
@@ -79,7 +79,7 @@ export function Profile(): JSX.Element {
 
             <section class="block" aria-labelledby="profile-tools">
                 <h2 id="profile-tools">
-                    <span aria-hidden="true">🧰 </span>My toolbox
+                    <span aria-hidden="true">🧰 </span>Harness and agents
                 </h2>
                 <div class="tools">
                     <For each={TOOLS}>
