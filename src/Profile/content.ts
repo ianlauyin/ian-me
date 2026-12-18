@@ -19,7 +19,7 @@ export const AGENT_LOG: LogLine[] = [
     {who: "ian", text: "Update the log API."},
     {who: "agent", text: "Read AGENTS.md and spec/api.md."},
     {who: "agent", text: "Updated the code and the API spec."},
-    {who: "agent", text: "ian-lint found a rule violation. I corrected it. Lint and tests passed."},
+    {who: "agent", text: "ian-project-lint found a rule violation. I corrected it. Lint and tests passed."},
     {who: "ian", text: "Reviewed the diff and the test results. Commit the change."},
     {who: "done", text: "Pushed the commit. CI checks passed. ✓"},
 ];
@@ -36,7 +36,7 @@ export const LOOP: Step[] = [
     },
     {
         title: "Check code with linters",
-        text: "ian-lint checks project rules. Biome checks JavaScript and TypeScript. Stylelint checks CSS. Agents correct the errors that the linters report.",
+        text: "ian-project-lint checks project rules. Biome checks JavaScript and TypeScript. Stylelint checks CSS. Agents correct the errors that the linters report.",
     },
     {
         title: "Run automated checks",
@@ -60,7 +60,7 @@ export const PROJECTS: Project[] = [
         icon: "🧱",
         name: "ian-framework",
         stack: "Rust · SolidJS",
-        summary: "Shared libraries give agents standard ways to add logging, sessions, and storage. My custom linter, ian-lint, checks the code against project rules.",
+        summary: "Shared libraries give agents standard ways to add logging, sessions, and storage. My custom linter, ian-project-lint, checks the code against project rules.",
     },
     {
         icon: "🧰",
@@ -82,7 +82,7 @@ export interface ToolGroup {
 }
 
 export const TOOLS: ToolGroup[] = [
-    {name: "Harness tools", tools: ["AGENTS.md", "Per-feature specs", "ian-lint", "Biome", "Stylelint", "Tests and CI"]},
+    {name: "Harness tools", tools: ["AGENTS.md", "Per-feature specs", "ian-project-lint", "Biome", "Stylelint", "Tests and CI"]},
     {name: "AI agents", tools: ["Devin", "Claude Code", "Cursor"]},
 ];
 

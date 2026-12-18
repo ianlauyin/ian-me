@@ -9,7 +9,7 @@
         "typecheck": "tsc -p tsconfig.json",
         "test": "vitest run --passWithNoTests",
         "format": "biome format",
-        "lint": "biome check && ian-lint fe .",
+        "lint": "biome check && ian-project-lint frontend .",
         "check": "pnpm format && pnpm typecheck && pnpm test && pnpm lint"
     },
     "dependencies": {

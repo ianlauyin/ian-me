@@ -34,7 +34,11 @@ The build writes the page to `dist`. Copy the contents of `dist` to the web root
 
 ## Tests
 
-`pnpm lint` needs `ian-lint` of `ian-framework` on the `PATH`.
+`pnpm lint` needs `ian-project-lint` of `ian-framework` on the `PATH`. Install the revision that defines the rules for this site.
+
+```bash
+cargo install --locked --git https://github.com/ianlauyin/ian-framework --rev 862884d1370d11229e3ed1b9830ef1c08504bf0f ian-project-lint
+```
 
 ```bash
 pnpm check && pnpm build
