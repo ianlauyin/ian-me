@@ -8,7 +8,7 @@ Put a rule in one file only. When a rule applies to more than one feature, put i
 
 | File | Scope |
 |---|---|
-| `spec/agent-log.md` | The agent log in the hero card: `AGENT_LOG` and the demo steps |
-| `spec/favicon.md` | The tab icon |
-| `spec/page.md` | The profile page: the tone, the harness engineer content, and the project cards |
-| `spec/static-site.md` | The static build to `dist`, and how a static web server serves it |
+| `agent-log.md` | The agent log in the hero card: `AGENT_LOG` and the demo steps |
+| `favicon.md` | The tab icon |
+| `page.md` | The profile page: the tone, the harness engineer content, and the project cards |
+| `static-site.md` | The static build to `dist`, and how a static web server serves it |
