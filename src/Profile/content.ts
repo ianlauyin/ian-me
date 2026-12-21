@@ -83,7 +83,7 @@ export interface ToolGroup {
 
 export const TOOLS: ToolGroup[] = [
     {name: "Harness tools", tools: ["AGENTS.md", "Per-feature specs", "ian-lint", "Biome", "Stylelint", "Tests and CI"]},
-    {name: "AI agents", tools: ["Devin", "Claude Code", "Cursor"]},
+    {name: "AI agents", tools: ["Claude Code", "Cursor", "Antigravity", "Grok Bot"]},
 ];
 
 export interface Link {
